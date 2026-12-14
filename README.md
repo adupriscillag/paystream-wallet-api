@@ -22,3 +22,5 @@ reviewed pull request.
 - A teammate reviews before anything merges.
 
 Maintained by the Paystream platform team.
+
+Readiness: GET /health returns 200 when the API is up.
